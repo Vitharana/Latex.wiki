@@ -41,3 +41,7 @@ Following screen shows the basic layout in overleaf
 
 [[https://github.com/Vitharana/Latex/blob/main/Images/Picture4.png|width=1000px]]
 
+***
+In the view you can see the **recompile button**
+
+[[https://github.com/Vitharana/Latex/blob/main/Images/Picture5.png|width=400px]]
