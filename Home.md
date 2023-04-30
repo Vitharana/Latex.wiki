@@ -39,5 +39,5 @@ Add the email and password and make an account
 
 Following screen shows the basic layout in overleaf
 
-![](https://github.com/Vitharana/Latex/blob/main/Images/Picture4.png)
+[[https://github.com/Vitharana/Latex/blob/main/Images/Picture4.png|width=1000px]]
 
