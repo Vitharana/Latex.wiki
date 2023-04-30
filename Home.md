@@ -35,6 +35,8 @@ Add the email and password and make an account
 
 **Next click on create**
 
+***
+
 Following screen shows the basic layout in overleaf
 
 ![](https://github.com/Vitharana/Latex/blob/main/Images/Picture4.png)
