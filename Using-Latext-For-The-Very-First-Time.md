@@ -92,10 +92,12 @@ If you start typing the commands manually there are some auto complete command s
 
 [[https://github.com/Vitharana/Latex/blob/main/Images/Picture6.png|width = 700px]]
 
-**Arguments for square [ ] brackets **
+**Arguments for square [ ] brackets**
 
 The arguments to be passed inside the [ ] are optional you can avoid adding these square brackets [ ] at all or you can even add them and leave
 the inside blank.
+
+
 
 possibilities:
 
@@ -107,7 +109,7 @@ possibilities:
 \document[optional]{}
 ```
 
-**Arguments for curly { } brackets **
+**Arguments for curly { } brackets**
 
 These arguments are important to be passed it defines the type of the document that you intend to create different options are available for you to use inside the curly brackets as follows:
 * article (by default this option allows us to create a normal document)
@@ -117,5 +119,7 @@ These arguments are important to be passed it defines the type of the document t
 You can also view some possible options as it will be suggested automatically 
 
 [[https://github.com/Vitharana/Latex/blob/main/Images/Picture7.png | width = 700]]
+
+
 
 
