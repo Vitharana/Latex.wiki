@@ -12,7 +12,7 @@ In this tutorial we are focusing on using the Latex online to get you started
 ## LaTex Online
 Getting started with latex is simple as we have have a tool called **overleaf** that we can use to make online documents that even allow us to add collaborators and work together online.
 
-[[https://github.com/Vitharana/Latex/blob/main/Images/overleaf_wide_colour_light_bg.svg|width=200px]]
+[[https://github.com/Vitharana/Latex/blob/main/Images/overleaf_wide_colour_light_bg.svg|width=700px]]
 
 To use this tool we have to create an account:
 
