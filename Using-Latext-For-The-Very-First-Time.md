@@ -140,6 +140,8 @@ sample text
 
 \end{document}
 ```
+![](https://github.com/Vitharana/Latex/blob/main/Images/Picture8.png)
+
 The following code will produce a document with "sample text" on it, note that some commands work like html tags where they have to end once declared so they work as pairs
 the document class is an example so when you add those commands you need to add the ending command and use the other code statements in-between the start and the end.
 
