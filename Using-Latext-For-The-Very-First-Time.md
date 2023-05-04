@@ -156,3 +156,4 @@ the document class is an example so when you add those commands you need to add 
 
 **\%** denotes a single line comment in latex
 
+When you edit latex documents its always aa better to recompile often once you have made a change to avoid errors in the code accumilating as it would be very hard to debug later.
