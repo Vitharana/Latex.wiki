@@ -97,7 +97,14 @@ If you start typing the commands manually there are some auto complete command s
 The arguments to be passed inside the [ ] are optional you can avoid adding these square brackets [ ] at all or you can even add them and leave
 the inside blank.
 
+These optional arguments can be used to set the default font size for the document, by default the font size is 10pt
+mostly a common font size for most of the documents is 11pt so you can change the font size by using this optional argument.
 
+```
+\documentclass[11pt]{article}
+```
+
+Note that only 10pt, 11pt and 12 pt is supported by the standard document class
 
 possibilities:
 
