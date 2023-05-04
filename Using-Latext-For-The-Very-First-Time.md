@@ -67,3 +67,27 @@ By default when you created the new project you will get the following basic cod
 
 ```
 Hitting the recompile button without a code or a code with errors will result in a compile error and may not generate the pdf properly
+
+## Basic document format
+In the code editor commands are used to produce the latex outputs
+the commands start with **\** (back slash)
+
+If you look at the default sample code that I have provided above you can see the following code line
+```
+\documentclass{article}
+```
+
+This command accepts several arguments that defines the what your document is :
+
+More arguments could be added by using the following expanded command if necessary,
+the expanded similar command is as follows:
+
+```
+\document[]{}
+```
+
+The arguments or the options for creating the document are passed inside the square [ ] and the curly { } brackets.
+
+If you start typing the commands manually there are some auto complete command suggestions that  you could select
+
+
