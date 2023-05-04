@@ -88,6 +88,16 @@ the expanded similar command is as follows:
 
 The arguments or the options for creating the document are passed inside the square [ ] and the curly { } brackets.
 
+possibilities:
+
+```
+\document{}
+```
+
+```
+\document[optional]{}
+```
+
 If you start typing the commands manually there are some auto complete command suggestions that  you could select
 
 [[https://github.com/Vitharana/Latex/blob/main/Images/Picture6.png|width = 700px]]
@@ -106,16 +116,6 @@ mostly a common font size for most of the documents is 11pt so you can change th
 
 Note that only 10pt, 11pt and 12 pt is supported by the standard document class
 
-possibilities:
-
-```
-\document{}
-```
-
-```
-\document[optional]{}
-```
-
 **Arguments for curly { } brackets**
 
 These arguments are important to be passed it defines the type of the document that you intend to create different options are available for you to use inside the curly brackets as follows:
@@ -127,6 +127,30 @@ You can also view some possible options as it will be suggested automatically
 
 [[https://github.com/Vitharana/Latex/blob/main/Images/Picture7.png | width = 700]]
 
+## Starting a simple document
+The basic code is as follows you can type the following in the overleaf code editor and use the recompile button to see the result
+
+```
+\documentclass[11pt]{article}
+\begin{document}
+sample text
+
+\end{document}
 
 
+\end{document}
+```
+The following code will produce a document with "sample text" on it, note that some commands work like html tags where they have to end once declared so they work as pairs
+the document class is an example so when you add those commands you need to add the ending command and use the other code statements in-between the start and the end.
+
+```
+\documentclass{article}
+
+%other code 1
+%other code 2
+
+\end{document}
+```
+
+**%** denotes a single line comment in latex
 
