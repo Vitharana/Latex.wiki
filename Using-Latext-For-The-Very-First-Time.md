@@ -90,4 +90,4 @@ The arguments or the options for creating the document are passed inside the squ
 
 If you start typing the commands manually there are some auto complete command suggestions that  you could select
 
-
+[[https://github.com/Vitharana/Latex/blob/main/Images/Picture6.png|width = 300px]]
