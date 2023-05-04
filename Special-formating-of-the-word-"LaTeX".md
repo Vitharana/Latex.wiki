@@ -60,5 +60,6 @@ The word LaTeX with specific formatting \LaTeX\ is shown here
 ```
 When the **Recompile** button is pressd the following output with the intended spacing will be available as the pdf output
 
-![](https://github.com/Vitharana/Latex/blob/main/Images/Screenshot%202023-05-04%20174050.png)
+![](https://github.com/Vitharana/Latex/blob/main/Images/Screenshot%202023-05-04%20174233.png)
+
 
