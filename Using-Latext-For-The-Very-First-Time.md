@@ -154,5 +154,5 @@ the document class is an example so when you add those commands you need to add 
 \end{document}
 ```
 
-**%** denotes a single line comment in latex
+**\%** denotes a single line comment in latex
 
