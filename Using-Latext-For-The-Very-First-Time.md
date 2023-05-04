@@ -157,3 +157,14 @@ the document class is an example so when you add those commands you need to add 
 **\%** denotes a single line comment in latex
 
 When you edit latex documents its always aa better to recompile often once you have made a change to avoid errors in the code accumilating as it would be very hard to debug later.
+
+As you have now made your simple document you can view your projects by clicking the home button.
+
+[[https://github.com/Vitharana/Latex/blob/main/Images/Picture9.png | width = 400px]]
+
+In this view you can see the projects that you have created, edit them or even download them.
+You can also start a new project using this window.
+
+![image](https://user-images.githubusercontent.com/25489564/236134137-a31d696e-5205-493e-9cc5-17a8ac9602ab.png)
+
+Thanks for following up !
